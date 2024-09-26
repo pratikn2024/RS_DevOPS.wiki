@@ -84,7 +84,8 @@ Configured IDP and Trust polices under IAM
 ![image](https://github.com/user-attachments/assets/074ba888-b795-4e43-a701-68fab0fafccd)
 
  
-![image](https://github.com/user-attachments/assets/2f0b04e5-f225-4822-955f-1a29489b41e9)
+![image](https://github.com/user-attachments/assets/45d7cfa3-f81c-4519-aa1c-a3a7efac5a36)
+
 
  
  
